@@ -16,16 +16,16 @@
  small{display:block;margin-top:18px;color:#888}
 </style></head><body><div class="card">
 <h1>Verificación de certificados</h1>
-<p>Capacitación VCS Mobile · Tönnjes Card Latinoamérica</p>
+<p>Capacitación Sistema de Control Vehicular Web (VCS Web) · Tönnjes Card Latinoamérica</p>
 <p>Escriba el <b>código de verificación</b> impreso sobre el QR de su certificado.</p>
-<input id="c" placeholder="TCL-VCS-260929-001-xxxxxxxxxxxxxxxx" autocomplete="off" spellcheck="false">
+<input id="c" placeholder="TCL-VCSW-261123-001-xxxxxxxxxxxxxxxx" autocomplete="off" spellcheck="false">
 <button id="b" onclick="ir()">Ver certificado</button>
 <div id="m" style="color:#b00000;font-size:.9rem;min-height:1.2em;margin-top:10px"></div>
 <small>También puede escanear el código QR. Compruebe que la dirección empiece con
-<b>tonnjes-latam.github.io/certificados-vcs</b> y que el nombre coincida con el del documento.</small>
+<b>tonnjes-latam.github.io/certificados-vcs-web</b> y que el nombre coincida con el del documento.</small>
 </div>
 <script>
- var formato=/^TCL-VCS-[0-9]{6}-[0-9]{3}-[0-9a-f]{16}$/;
+ var formato=/^TCL-VCSW-[0-9]{6}-[0-9]{3}-[0-9a-f]{16}$/;
  function normalizar(t){t=t.trim().split(' ').join('');var i=t.lastIndexOf('-');
    return i<0?t.toUpperCase():t.slice(0,i).toUpperCase()+'-'+t.slice(i+1).toLowerCase();}
  function ir(){var c=normalizar(document.getElementById('c').value),m=document.getElementById('m');
